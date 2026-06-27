@@ -1,0 +1,12 @@
+[package]
+name = "selective-proxy"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A local selective HTTP proxy for routing AI domains through an upstream proxy."
+
+[profile.release]
+codegen-units = 1
+lto = true
+panic = "abort"
+strip = true
